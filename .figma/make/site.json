@@ -1,0 +1,10 @@
+{
+  "description": "Dashboard for junior functional verifiers to review service requests, manage will-opening schedules and authorizations, track SLA deadlines, and access verification history.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
